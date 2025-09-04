@@ -1,0 +1,1 @@
+(this["webpackJsonpchatbot-widget"]=this["webpackJsonpchatbot-widget"]||[]).push([[15],{609:function(t,c,e){"use strict";e.r(c);var i=e(4),s=(e(2),e(525)),a=(e(526),e(1));c.default=function(t){return Object(a.jsx)(s.Editor,Object(i.a)({},t))}}}]);
